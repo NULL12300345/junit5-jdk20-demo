@@ -41,4 +41,9 @@ class CalculatorTest {
             calculator.divide(10, 0);
         }, "Phải bắn ra ngoại lệ IllegalArgumentException khi chia cho 0");
     }
+    @Test
+    @DisplayName("Kiểm tra đường đi với số âm cho path coverage")
+    void testDivideNegativePath() {
+        assertEquals(-3, calculator.divide(-6, 2), "-6 / 2 phải bằng -3");
+    }
 }
