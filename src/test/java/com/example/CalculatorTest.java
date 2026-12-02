@@ -41,4 +41,9 @@ class CalculatorTest {
             calculator.divide(10, 0);
         }, "Phải bắn ra ngoại lệ IllegalArgumentException khi chia cho 0");
     }
+    @Test
+    @DisplayName("Kiểm tra phép chia bình thường để phủ lệnh")
+    void testDivideNormal() {
+        assertEquals(5, calculator.divide(10, 2), "10 / 2 phải bằng 5");
+    }
 }
